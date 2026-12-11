@@ -332,3 +332,7 @@ html .ck-dialog{--ck-accent:#b36b00}
   [data-reveal].pre{opacity:1;transform:none}
 }
 .days button small{font-size:12px;font-weight:500;color:var(--ink-3)}
+
+/* Reserve JS-filled dashboard areas (no layout shift) */
+#member-kpis:empty,#admin-kpis:empty{min-height:112px}#attendance-chart:empty{min-height:214px}#admin-classes:empty{min-height:448px}#members:empty{min-height:373px}
+@media (max-width:900px){#member-kpis:empty,#admin-kpis:empty{min-height:235px}}
