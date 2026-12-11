@@ -167,7 +167,7 @@ def head(L, r, title, desc, canon=None, alt=None, robots=None, og=None):
               f'<meta property="og:title" content="{html.escape(og)}">', f'<meta property="og:description" content="{html.escape(desc)}">', f'<meta property="og:url" content="{canon}">',
               f'<meta property="og:image" content="{SITE}img/og.jpg">', '<meta property="og:image:width" content="1200">', '<meta property="og:image:height" content="630">', '<meta name="twitter:card" content="summary_large_image">']
     s += ['<meta http-equiv="Content-Security-Policy" content="default-src \'self\'; img-src \'self\' data:; style-src \'self\'; script-src \'self\'; font-src \'self\'; connect-src \'self\'; object-src \'none\'; base-uri \'self\'; form-action \'self\'">',
-          f'<link rel="icon" href="{r}favicon.svg" type="image/svg+xml">', f'<link rel="preload" href="{r}fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>',
+          f'<link rel="icon" href="{r}favicon.svg?v=5" type="image/svg+xml">', f'<link rel="icon" href="{r}favicon.ico?v=5" sizes="16x16 32x32">', f'<link rel="icon" type="image/png" sizes="32x32" href="{r}icons/favicon-32.png?v=5">', f'<link rel="apple-touch-icon" sizes="180x180" href="{r}icons/apple-touch-icon.png?v=5">', f'<link rel="preload" href="{r}fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>',
           f'<link rel="stylesheet" href="{r}fonts.css?v={V}">', f'<link rel="stylesheet" href="{r}forja.css?v={V}">', f'<link rel="stylesheet" href="{r}cookies.css?v=1">',
           f'<script src="{ck}?v=1" defer data-key="demo-gimnasio" data-owner="FORJA" data-policy="{pol}" data-accent="#f5a524"></script>', f'<script src="{r}forja.js?v={V}" defer></script>']
     if canon:
